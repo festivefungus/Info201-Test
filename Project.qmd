@@ -1,0 +1,37 @@
+---
+title: "Projectjoining"
+author: "Dylan Au, Omar Khan, Alexander Seshan"
+format: 
+    html:
+      embed-resources: True
+editor: visual
+---
+
+1.  <div>
+
+    ```{R}
+    library(dplyr)
+
+    inflation_df <- read.csv("InflationDF.csv")
+    pizza_df <- read.csv("PizzaDF.csv")
+
+    Total_df <- pizza_df |> left_join(inflation_df, join_by("Year"))
+
+    glimpse(inflation_df)
+    glimpse(pizza_df)
+    glimpse(Total_df)
+
+
+    ```
+
+    </div>
+
+Our pizza_df loads in the collected dataset of an individual buying a slice of pizza everyday in New York City, included helpful date like the price and data purchased. Our inflation_df shows the year and inflation increase by month. We successfully joined the 2 datasheets with the year column so each pizza place has a lsit of the inflation for the given year which we will then be able to use and compare in Total_df.
+
+Link to where we got our pizza data
+
+this is the link to the original dataset before i made a copy https://docs.google.com/spreadsheets/d/1EY3oi9ttxybG0A0Obtwey6BFu7QLqdHe02JApijgztg/edit?gid=0#gid=0
+
+i can't find the link but we came across ithrough this website <https://www.data-is-plural.com/>
+
+Link to where we got out inflation data <https://www.usinflationcalculator.com/inflation/current-inflation-rates/>
